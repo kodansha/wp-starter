@@ -27,5 +27,4 @@ echo ↓
 echo $original_bedrock_tag : The most recent Bedrock tag
 echo "========================================================================="
 
-# git difftool -d ${wp_starter_bedrock_tag} ${original_bedrock_tag}
-git diffa ${wp_starter_bedrock_tag} ${original_bedrock_tag}
+git difftool -d ${wp_starter_bedrock_tag} ${original_bedrock_tag}
